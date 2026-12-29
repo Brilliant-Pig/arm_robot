@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "robot_calibration_file": "robot_calibration.json",
+  "coordinate_frame": "robot_base_xy_mm",
+  "kit_models": [
+    {
+      "kit_id": "standard_8x12_9mm",
+      "rows": 8,
+      "cols": 12,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    },
+    {
+      "kit_id": "cryo_9x12_9mm",
+      "rows": 9,
+      "cols": 12,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    },
+    {
+      "kit_id": "cryo_9x9_9mm",
+      "rows": 9,
+      "cols": 9,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    },
+    {
+      "kit_id": "cryo_10x12_9mm",
+      "rows": 10,
+      "cols": 12,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    },
+    {
+      "kit_id": "compact_6x8_9mm",
+      "rows": 6,
+      "cols": 8,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    },
+    {
+      "kit_id": "plate_10x10_9mm",
+      "rows": 10,
+      "cols": 10,
+      "well_pitch_mm": 9.0,
+      "well_diameter_mm": 6.8,
+      "pitch_tolerance": 0.15,
+      "orientation": "auto"
+    }
+  ]
+}
