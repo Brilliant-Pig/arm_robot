@@ -1,0 +1,689 @@
+<?xml version="1.0"?>
+
+<robot xmlns:xacro="http://ros.org/wiki/xacro"
+       name="arm_robot">
+
+
+<xacro:property name="blue" value="0 0 1 1"/>
+<xacro:property name="gray" value="0.5 0.5 0.5 1"/>
+
+
+<!-- ========================= -->
+<!-- Base -->
+<!-- ========================= -->
+
+<link name="base_link">
+
+<visual>
+<geometry>
+
+<cylinder
+radius="0.04"
+length="0.0415"/>
+
+</geometry>
+
+<origin
+xyz="0 0 0.02075"/>
+
+<material name="gray">
+<color rgba="${gray}"/>
+</material>
+
+</visual>
+
+
+<collision>
+
+<geometry>
+
+<cylinder
+radius="0.04"
+length="0.0415"/>
+
+</geometry>
+
+<origin
+xyz="0 0 0.02075"/>
+
+</collision>
+
+
+</link>
+
+
+
+<!-- ========================= -->
+<!-- joint0 base rotation -->
+<!-- ========================= -->
+
+
+<joint
+name="joint0"
+type="revolute">
+
+
+<parent link="base_link"/>
+
+<child link="link1"/>
+
+
+<origin
+xyz="0 0 0.0415"/>
+
+
+<axis xyz="0 0 1"/>
+
+
+<limit
+lower="-3.14"
+upper="3.14"
+effort="10"
+velocity="2"/>
+
+
+</joint>
+
+
+
+<!-- ========================= -->
+<!-- link1 -->
+<!-- ========================= -->
+
+
+<link name="link1">
+
+
+<visual>
+
+<geometry>
+
+<box size="0.04 0.02 0.065"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.0325"/>
+
+
+<material name="blue">
+
+<color rgba="${blue}"/>
+
+</material>
+
+
+</visual>
+
+
+<collision>
+
+<geometry>
+
+<box size="0.04 0.02 0.065"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.0325"/>
+
+
+</collision>
+
+
+</link>
+
+
+
+<!-- ========================= -->
+<!-- joint1 -->
+<!-- ========================= -->
+
+
+<joint
+name="joint1"
+type="revolute">
+
+
+<parent link="link1"/>
+
+<child link="link2"/>
+
+
+<origin
+xyz="0 0 0.065"/>
+
+
+<axis xyz="0 1 0"/>
+
+
+<limit
+lower="-1.2"
+upper="1.0"
+effort="10"
+velocity="2"/>
+
+
+</joint>
+
+
+
+
+<!-- ========================= -->
+<!-- link2 120mm -->
+<!-- ========================= -->
+
+
+<link name="link2">
+
+
+<visual>
+
+<geometry>
+
+<cylinder
+radius="0.015"
+length="0.12"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.06"/>
+
+
+<material name="blue">
+
+<color rgba="${blue}"/>
+
+</material>
+
+
+</visual>
+
+
+<collision>
+
+<geometry>
+
+<cylinder
+radius="0.015"
+length="0.120"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.06"/>
+
+
+</collision>
+
+
+</link>
+
+
+
+
+<!-- joint2 -->
+
+
+<joint
+name="joint2"
+type="revolute">
+
+
+<parent link="link2"/>
+
+<child link="link3"/>
+
+
+<origin
+xyz="0 0 0.120"/>
+
+
+<axis xyz="0 1 0"/>
+
+
+<limit
+lower="-2.0"
+upper="0.3"
+effort="10"
+velocity="2"/>
+
+
+</joint>
+
+
+
+
+<!-- ========================= -->
+<!-- link3 75mm -->
+<!-- ========================= -->
+
+
+<link name="link3">
+
+
+<visual>
+
+<geometry>
+
+<cylinder
+radius="0.012"
+length="0.075"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.0375"/>
+
+
+</visual>
+
+
+<collision>
+
+<geometry>
+
+<cylinder
+radius="0.012"
+length="0.075"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.0375"/>
+
+
+</collision>
+
+
+</link>
+
+
+
+
+<!-- joint3 -->
+
+
+<joint
+name="joint3"
+type="revolute">
+
+
+<parent link="link3"/>
+
+<child link="link4"/>
+
+
+<origin
+xyz="0 0 0.075"/>
+
+
+<axis xyz="0 1 0"/>
+
+
+<limit
+lower="-1.5"
+upper="0.8"
+effort="10"
+velocity="2"/>
+
+
+</joint>
+
+
+
+
+<!-- ========================= -->
+<!-- link4 60mm -->
+<!-- ========================= -->
+
+
+<link name="link4">
+
+
+<visual>
+
+<geometry>
+
+<cylinder
+radius="0.010"
+length="0.060"/>
+
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.030"/>
+
+
+</visual>
+
+
+
+<collision>
+
+<geometry>
+
+<cylinder
+radius="0.010"
+length="0.060"/>
+
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.030"/>
+
+
+</collision>
+
+
+</link>
+
+
+
+
+
+<!-- ========================= -->
+<!-- joint4 wrist rotation -->
+<!-- ========================= -->
+
+
+<joint
+name="joint4"
+type="revolute">
+
+
+<parent link="link4"/>
+
+<child link="link5"/>
+
+
+<origin
+xyz="0 0 0.060"/>
+
+
+<axis xyz="0 0 1"/>
+
+
+<limit
+lower="-3.14"
+upper="3.14"
+effort="10"
+velocity="2"/>
+
+
+</joint>
+
+
+
+
+<!-- ========================= -->
+<!-- link5 -->
+<!-- ========================= -->
+
+
+<link name="link5">
+
+
+<visual>
+
+<geometry>
+
+<cylinder
+radius="0.008"
+length="0.055"/>
+
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.0275"/>
+
+
+</visual>
+
+
+</link>
+
+
+
+
+
+<!-- ========================= -->
+<!-- gripper servo5 -->
+<!-- ========================= -->
+
+
+<joint
+name="gripper_joint"
+type="revolute">
+
+
+<parent link="link5"/>
+
+<child link="gripper_base"/>
+
+
+<origin
+xyz="0 0 0.055"/>
+
+
+<axis xyz="0 0 1"/>
+
+
+<limit
+lower="-1.0"
+upper="1.0"
+effort="5"
+velocity="0.5"/>
+
+
+</joint>
+
+
+
+
+<!-- ========================= -->
+<!-- gripper base -->
+<!-- ========================= -->
+
+
+<link name="gripper_base">
+
+
+<visual>
+
+<geometry>
+
+<box size="0.030 0.020 0.010"/>
+
+</geometry>
+
+
+<origin
+xyz="0 0 0.015"/>
+
+
+</visual>
+
+
+</link>
+
+
+
+
+
+<!-- left finger -->
+
+
+<joint
+name="left_finger_joint"
+type="prismatic">
+
+<parent link="gripper_base"/>
+
+<child link="left_finger"/>
+
+<origin xyz="0.02 0 0"/>
+
+<axis xyz="1 0 0"/>
+
+
+<limit
+lower="0"
+upper="0.03"
+effort="5"
+velocity="0.05"/>
+
+</joint>
+
+
+<link name="left_finger">
+
+<visual>
+
+<geometry>
+
+<box size="0.01 0.01 0.05"/>
+
+</geometry>
+
+
+<origin xyz="0 0 0.025"/>
+
+
+<material name="blue">
+<color rgba="${blue}"/>
+</material>
+
+
+</visual>
+
+</link>
+
+
+<!-- right finger -->
+
+
+<joint
+name="right_finger_joint"
+type="prismatic">
+
+
+<parent link="gripper_base"/>
+
+<child link="right_finger"/>
+
+
+<origin xyz="-0.02 0 0"/>
+
+
+<axis xyz="-1 0 0"/>
+
+
+<limit
+lower="0"
+upper="0.03"
+effort="5"
+velocity="0.05"/>
+
+
+<mimic
+joint="left_finger_joint"
+multiplier="1"/>
+
+
+</joint>
+
+
+
+<link name="right_finger">
+
+
+<visual>
+
+
+<geometry>
+
+<box size="0.01 0.01 0.05"/>
+
+</geometry>
+
+
+<origin xyz="0 0 0.025"/>
+
+
+<material name="blue">
+<color rgba="${blue}"/>
+</material>
+
+
+</visual>
+
+
+</link>
+
+<!-- ros2_control -->
+<ros2_control name="arm_robot_system" type="system">
+
+  <hardware>
+    <plugin>arm_hardware/ArmSystem</plugin>
+  </hardware>
+
+
+  <joint name="joint0">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+  <joint name="joint1">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+  <joint name="joint2">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+  <joint name="joint3">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+  <joint name="joint4">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+  <joint name="gripper_joint">
+    <command_interface name="position"/>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+
+</ros2_control>
+
+</robot>

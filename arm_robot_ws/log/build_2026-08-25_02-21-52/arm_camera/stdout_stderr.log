@@ -1,0 +1,15 @@
+[35m[1mConsolidate compiler generated dependencies of target mindvision_camera[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/mindvision_camera.dir/src/main.cpp.o[0m
+[01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:[m[K In constructor ‘[01m[KMindVisionCamera::MindVisionCamera()[m[K’:
+[01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:266:17:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kconst char*[m[K’ to ‘[01m[Kint[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  266 |                 [01;31m[K"/home/mindvision/linuxSDK_V2.1.0.49202602041120/demo/QT5_Demo/Camera/Configs/MV-GE507GC-Group0.config"[m[K
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                 [01;31m[K|[m[K
+      |                 [01;31m[Kconst char*[m[K
+In file included from [01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:1[m[K:
+[01m[K/home/orangepi/mindvision/linuxSDK_V2.1.0.49202602041120/include/CameraApi.h:1894:21:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[KCameraSdkStatus CameraLoadParameter(CameraHandle, int)[m[K’
+ 1894 |     [01;36m[Kint             iTeam[m[K
+      |     [01;36m[K~~~~~~~~~~~~~~~~^~~~~[m[K
+gmake[2]: *** [CMakeFiles/mindvision_camera.dir/build.make:76：CMakeFiles/mindvision_camera.dir/src/main.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/mindvision_camera.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

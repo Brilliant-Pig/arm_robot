@@ -1,0 +1,18 @@
+[2.268s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data
+[3.074s] running develop
+[3.796s] running egg_info
+[3.825s] writing arm_hardware.egg-info/PKG-INFO
+[3.827s] writing dependency_links to arm_hardware.egg-info/dependency_links.txt
+[3.832s] writing entry points to arm_hardware.egg-info/entry_points.txt
+[3.839s] writing requirements to arm_hardware.egg-info/requires.txt
+[3.841s] writing top-level names to arm_hardware.egg-info/top_level.txt
+[3.903s] reading manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[3.905s] writing manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[3.939s] running build_ext
+[3.939s] Creating /home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm-hardware.egg-link (link to .)
+[3.941s] Installing servo_driver script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+[3.944s] Installing vision_grasp_node script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+[3.944s] 
+[3.944s] Installed /home/orangepi/arm_robot_ws/build/arm_hardware
+[3.944s] running symlink_data
+[4.230s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_hardware' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data

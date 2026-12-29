@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: arm-vision
+Version: 0.0.0
+Summary: arm vision package
+Maintainer: orangepi
+Maintainer-email: orangepi@todo.todo
+License: Apache-2.0
+Requires-Dist: setuptools

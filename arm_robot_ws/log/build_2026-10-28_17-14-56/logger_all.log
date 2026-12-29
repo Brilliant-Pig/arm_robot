@@ -1,0 +1,336 @@
+[1.594s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'arm_hardware', 'arm_vision', '--symlink-install']
+[1.595s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['arm_hardware', 'arm_vision'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f841f1db0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f843bad70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f843bad70>>, mixin_verb=('build',))
+[4.146s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[4.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[4.149s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[4.151s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[4.152s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[4.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[4.155s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/orangepi/arm_robot_ws'
+[4.157s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[4.175s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[4.179s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[4.184s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[4.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[4.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[4.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[4.199s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[4.201s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[4.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[4.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[4.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[4.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[4.361s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[4.370s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['ignore', 'ignore_ament_install']
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'ignore'
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'ignore_ament_install'
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['colcon_pkg']
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'colcon_pkg'
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['colcon_meta']
+[4.381s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'colcon_meta'
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['ros']
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'ros'
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['cmake', 'python']
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'cmake'
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'python'
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extensions ['python_setup_py']
+[4.382s] Level 1:colcon.colcon_core.package_identification:_identify(Camera) by extension 'python_setup_py'
+[4.390s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['ignore', 'ignore_ament_install']
+[4.391s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'ignore'
+[4.398s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'ignore_ament_install'
+[4.399s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['colcon_pkg']
+[4.399s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'colcon_pkg'
+[4.399s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['colcon_meta']
+[4.400s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'colcon_meta'
+[4.400s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['ros']
+[4.400s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'ros'
+[4.401s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['cmake', 'python']
+[4.401s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'cmake'
+[4.401s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'python'
+[4.401s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extensions ['python_setup_py']
+[4.402s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/Data) by extension 'python_setup_py'
+[4.403s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['ignore', 'ignore_ament_install']
+[4.406s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'ignore'
+[4.409s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'ignore_ament_install'
+[4.412s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['colcon_pkg']
+[4.413s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'colcon_pkg'
+[4.417s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['colcon_meta']
+[4.418s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'colcon_meta'
+[4.419s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['ros']
+[4.422s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'ros'
+[4.424s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['cmake', 'python']
+[4.424s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'cmake'
+[4.425s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'python'
+[4.426s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extensions ['python_setup_py']
+[4.426s] Level 1:colcon.colcon_core.package_identification:_identify(Camera/log) by extension 'python_setup_py'
+[4.428s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[4.429s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[4.429s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[4.431s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['ignore', 'ignore_ament_install']
+[4.432s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'ignore'
+[4.432s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'ignore_ament_install'
+[4.433s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['colcon_pkg']
+[4.434s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'colcon_pkg'
+[4.434s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['colcon_meta']
+[4.435s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'colcon_meta'
+[4.435s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['ros']
+[4.436s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'ros'
+[4.437s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['cmake', 'python']
+[4.438s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'cmake'
+[4.438s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'python'
+[4.439s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extensions ['python_setup_py']
+[4.440s] Level 1:colcon.colcon_core.package_identification:_identify(calibration) by extension 'python_setup_py'
+[4.447s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['ignore', 'ignore_ament_install']
+[4.447s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'ignore'
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'ignore_ament_install'
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['colcon_pkg']
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'colcon_pkg'
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['colcon_meta']
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'colcon_meta'
+[4.448s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['ros']
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'ros'
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['cmake', 'python']
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'cmake'
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'python'
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extensions ['python_setup_py']
+[4.449s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/images) by extension 'python_setup_py'
+[4.450s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['ignore', 'ignore_ament_install']
+[4.450s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'ignore'
+[4.450s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'ignore_ament_install'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['colcon_pkg']
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'colcon_pkg'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['colcon_meta']
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'colcon_meta'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['ros']
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'ros'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['cmake', 'python']
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'cmake'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'python'
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extensions ['python_setup_py']
+[4.451s] Level 1:colcon.colcon_core.package_identification:_identify(calibration/undistorted) by extension 'python_setup_py'
+[4.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[4.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[4.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[4.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[4.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[4.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[4.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[4.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[4.455s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[4.455s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[4.455s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[4.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extensions ['ignore', 'ignore_ament_install']
+[4.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extension 'ignore'
+[4.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extension 'ignore_ament_install'
+[4.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extensions ['colcon_pkg']
+[4.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extension 'colcon_pkg'
+[4.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extensions ['colcon_meta']
+[4.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extension 'colcon_meta'
+[4.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extensions ['ros']
+[4.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_camera) by extension 'ros'
+[4.465s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_camera' with type 'ros.ament_cmake' and name 'arm_camera'
+[4.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['ignore', 'ignore_ament_install']
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ignore'
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ignore_ament_install'
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['colcon_pkg']
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'colcon_pkg'
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['colcon_meta']
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'colcon_meta'
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['ros']
+[4.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ros'
+[4.475s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_control' with type 'ros.ament_python' and name 'arm_control'
+[4.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extensions ['ignore', 'ignore_ament_install']
+[4.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extension 'ignore'
+[4.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extension 'ignore_ament_install'
+[4.477s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extensions ['colcon_pkg']
+[4.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extension 'colcon_pkg'
+[4.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extensions ['colcon_meta']
+[4.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extension 'colcon_meta'
+[4.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extensions ['ros']
+[4.478s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_description) by extension 'ros'
+[4.482s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_description' with type 'ros.ament_cmake' and name 'arm_description'
+[4.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extensions ['ignore', 'ignore_ament_install']
+[4.483s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extension 'ignore'
+[4.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extension 'ignore_ament_install'
+[4.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extensions ['colcon_pkg']
+[4.484s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extension 'colcon_pkg'
+[4.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extensions ['colcon_meta']
+[4.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extension 'colcon_meta'
+[4.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extensions ['ros']
+[4.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware) by extension 'ros'
+[4.487s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_hardware' with type 'ros.ament_python' and name 'arm_hardware'
+[4.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[4.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extension 'ignore'
+[4.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extension 'ignore_ament_install'
+[4.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extensions ['colcon_pkg']
+[4.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extension 'colcon_pkg'
+[4.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extensions ['colcon_meta']
+[4.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extension 'colcon_meta'
+[4.490s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extensions ['ros']
+[4.490s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_hardware_interface) by extension 'ros'
+[4.493s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_hardware_interface' with type 'ros.ament_cmake' and name 'arm_hardware_interface'
+[4.493s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[4.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extension 'ignore'
+[4.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extension 'ignore_ament_install'
+[4.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extensions ['colcon_pkg']
+[4.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extension 'colcon_pkg'
+[4.494s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extensions ['colcon_meta']
+[4.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extension 'colcon_meta'
+[4.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extensions ['ros']
+[4.495s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_moveit_config) by extension 'ros'
+[4.514s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_moveit_config' with type 'ros.ament_cmake' and name 'arm_moveit_config'
+[4.514s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extensions ['ignore', 'ignore_ament_install']
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extension 'ignore'
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extension 'ignore_ament_install'
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extensions ['colcon_pkg']
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extension 'colcon_pkg'
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extensions ['colcon_meta']
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extension 'colcon_meta'
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extensions ['ros']
+[4.515s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_vision) by extension 'ros'
+[4.523s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_vision' with type 'ros.ament_python' and name 'arm_vision'
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ignore', 'ignore_ament_install']
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore'
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore_ament_install'
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_pkg']
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_pkg'
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_meta']
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_meta'
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ros']
+[4.524s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ros'
+[4.525s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['cmake', 'python']
+[4.525s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'cmake'
+[4.525s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python'
+[4.525s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['python_setup_py']
+[4.525s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python_setup_py'
+[4.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[4.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[4.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[4.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[4.525s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[4.782s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arm_camera' in 'src/arm_camera'
+[4.782s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arm_control' in 'src/arm_control'
+[4.782s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arm_description' in 'src/arm_description'
+[4.782s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arm_hardware_interface' in 'src/arm_hardware_interface'
+[4.782s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'arm_moveit_config' in 'src/arm_moveit_config'
+[4.785s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_args' from command line to 'None'
+[4.786s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_target' from command line to 'None'
+[4.786s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.786s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[4.786s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[4.787s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[4.787s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[4.787s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[4.787s] Level 5:colcon.colcon_core.verb:set package 'arm_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.788s] DEBUG:colcon.colcon_core.verb:Building package 'arm_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/arm_robot_ws/build/arm_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/arm_robot_ws/install/arm_hardware', 'merge_install': False, 'path': '/home/orangepi/arm_robot_ws/src/arm_hardware', 'symlink_install': True, 'test_result_base': None}
+[4.789s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_args' from command line to 'None'
+[4.789s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_target' from command line to 'None'
+[4.790s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.790s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[4.790s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_clean_first' from command line to 'False'
+[4.790s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'cmake_force_configure' from command line to 'False'
+[4.790s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'ament_cmake_args' from command line to 'None'
+[4.791s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[4.791s] Level 5:colcon.colcon_core.verb:set package 'arm_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.791s] DEBUG:colcon.colcon_core.verb:Building package 'arm_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/arm_robot_ws/build/arm_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/arm_robot_ws/install/arm_vision', 'merge_install': False, 'path': '/home/orangepi/arm_robot_ws/src/arm_vision', 'symlink_install': True, 'test_result_base': None}
+[4.791s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[4.795s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[4.795s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/orangepi/arm_robot_ws/src/arm_hardware' with build type 'ament_python'
+[4.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_hardware', 'ament_prefix_path')
+[4.865s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[4.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/ament_prefix_path.ps1'
+[4.877s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/ament_prefix_path.dsv'
+[4.883s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/ament_prefix_path.sh'
+[4.889s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.889s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.944s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/orangepi/arm_robot_ws/src/arm_vision' with build type 'ament_python'
+[4.944s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_vision', 'ament_prefix_path')
+[4.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/ament_prefix_path.ps1'
+[4.946s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/ament_prefix_path.dsv'
+[4.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/ament_prefix_path.sh'
+[4.954s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.956s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.625s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/orangepi/arm_robot_ws/src/arm_hardware'
+[5.625s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.625s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.949s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/orangepi/arm_robot_ws/src/arm_vision'
+[6.950s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.950s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.275s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/arm_robot_ws/build/arm_vision': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data
+[11.490s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/orangepi/arm_robot_ws/install/arm_hardware/share/ament_index/resource_index/packages/arm_hardware
+[11.490s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.xml
+[11.491s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware/servo_driver
+[11.606s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/arm_robot_ws/build/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data --force
+[13.805s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_vision', 'pythonpath_develop')
+[13.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/build/arm_vision/share/arm_vision/hook/pythonpath_develop.ps1'
+[13.806s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/build/arm_vision/share/arm_vision/hook/pythonpath_develop.dsv'
+[13.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/build/arm_vision/share/arm_vision/hook/pythonpath_develop.sh'
+[13.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/arm_robot_ws/build/arm_vision' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data
+[14.319s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision' for CMake module files
+[14.320s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision' for CMake config files
+[14.321s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision/lib'
+[14.321s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision/bin'
+[14.322s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision/lib/pkgconfig/arm_vision.pc'
+[14.322s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages'
+[14.322s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_vision', 'pythonpath')
+[14.322s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/pythonpath.ps1'
+[14.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/pythonpath.dsv'
+[14.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/hook/pythonpath.sh'
+[14.328s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_vision/bin'
+[14.328s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_vision)
+[14.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/package.ps1'
+[14.345s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/package.dsv'
+[14.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/package.sh'
+[14.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/package.bash'
+[14.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision/package.zsh'
+[14.388s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/arm_robot_ws/install/arm_vision/share/colcon-core/packages/arm_vision)
+[14.395s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_hardware', 'pythonpath_develop')
+[14.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/build/arm_hardware/share/arm_hardware/hook/pythonpath_develop.ps1'
+[14.430s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/arm_robot_ws/build/arm_hardware' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data --force
+[14.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/build/arm_hardware/share/arm_hardware/hook/pythonpath_develop.dsv'
+[14.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/build/arm_hardware/share/arm_hardware/hook/pythonpath_develop.sh'
+[14.453s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware' for CMake module files
+[14.457s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware' for CMake config files
+[14.466s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware/lib'
+[14.467s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware/bin'
+[14.467s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware/lib/pkgconfig/arm_hardware.pc'
+[14.472s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages'
+[14.472s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_hardware', 'pythonpath')
+[14.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/pythonpath.ps1'
+[14.494s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/pythonpath.dsv'
+[14.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/hook/pythonpath.sh'
+[14.500s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/arm_robot_ws/install/arm_hardware/bin'
+[14.500s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_hardware)
+[14.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.ps1'
+[14.502s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.dsv'
+[14.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.sh'
+[14.508s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.bash'
+[14.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware/package.zsh'
+[14.519s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/arm_robot_ws/install/arm_hardware/share/colcon-core/packages/arm_hardware)
+[14.520s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[14.526s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[14.526s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[14.526s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[14.557s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[14.560s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[14.560s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[14.580s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[14.581s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/arm_robot_ws/install/local_setup.ps1'
+[14.602s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/orangepi/arm_robot_ws/install/_local_setup_util_ps1.py'
+[14.608s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/arm_robot_ws/install/setup.ps1'
+[14.613s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/arm_robot_ws/install/local_setup.sh'
+[14.615s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/orangepi/arm_robot_ws/install/_local_setup_util_sh.py'
+[14.616s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/arm_robot_ws/install/setup.sh'
+[14.627s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/arm_robot_ws/install/local_setup.bash'
+[14.642s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/arm_robot_ws/install/setup.bash'
+[14.652s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/arm_robot_ws/install/local_setup.zsh'
+[14.658s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/arm_robot_ws/install/setup.zsh'

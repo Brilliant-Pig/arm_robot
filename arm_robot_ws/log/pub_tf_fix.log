@@ -1,0 +1,2 @@
+[INFO] [1793006053.154265157] [publish_camera_tf]: board_frame 已发布 (板坐标系)
+[INFO] [1793006053.155278698] [publish_camera_tf]: 已发布静态TF: world→base_link, base_link→camera_link→camera_optical_frame

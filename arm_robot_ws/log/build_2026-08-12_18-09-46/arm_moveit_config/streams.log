@@ -1,0 +1,110 @@
+[0.029s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_moveit_config': CMAKE_PREFIX_PATH=/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/arm_robot_ws/build/arm_moveit_config -- -j8 -l8
+[0.198s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/arm_robot_ws/build/arm_moveit_config -- -j8 -l8
+[0.203s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_moveit_config': CMAKE_PREFIX_PATH=/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/arm_robot_ws/build/arm_moveit_config
+[0.225s] -- Install configuration: ""
+[0.227s] -- Execute custom install script
+[0.229s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/package_run_dependencies/arm_moveit_config
+[0.229s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/parent_prefix_path/arm_moveit_config
+[0.230s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/ament_prefix_path.sh
+[0.231s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/ament_prefix_path.dsv
+[0.231s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/path.sh
+[0.232s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/path.dsv
+[0.232s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.bash
+[0.233s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.sh
+[0.234s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.zsh
+[0.234s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.dsv
+[0.235s] -- Symlinking: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/package.dsv
+[0.265s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/packages/arm_moveit_config
+[0.266s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/cmake/arm_moveit_configConfig.cmake
+[0.266s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/cmake/arm_moveit_configConfig-version.cmake
+[0.267s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/package.xml
+[0.269s] [33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:67 (file):
+[0.270s]   Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+[0.270s]   symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+[0.271s]   Use the cmake_policy command to set the policy and suppress this warning.
+[0.271s] Call Stack (most recent call first):
+[0.272s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:361 (ament_cmake_symlink_install_directory)
+[0.272s]   cmake_install.cmake:46 (include)
+[0.273s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.273s] [0m
+[0.274s] [33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:78 (file):
+[0.274s]   Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+[0.275s]   symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+[0.275s]   Use the cmake_policy command to set the policy and suppress this warning.
+[0.275s] Call Stack (most recent call first):
+[0.276s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:361 (ament_cmake_symlink_install_directory)
+[0.276s]   cmake_install.cmake:46 (include)
+[0.277s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.278s] [0m
+[0.278s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/build/.built_by
+[0.279s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/build/COLCON_IGNORE
+[0.279s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/demo.launch.py
+[0.280s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/.colcon_install_layout
+[0.280s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/COLCON_IGNORE
+[0.281s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/_local_setup_util_ps1.py
+[0.281s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/_local_setup_util_sh.py
+[0.282s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.bash
+[0.283s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.ps1
+[0.283s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.sh
+[0.284s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.zsh
+[0.284s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.bash
+[0.285s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.ps1
+[0.285s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.sh
+[0.286s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.zsh
+[0.286s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/COLCON_IGNORE
+[0.286s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/build_2026-08-07_00-44-36/events.log
+[0.286s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/build_2026-08-07_00-44-36/logger_all.log
+[0.287s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest/events.log
+[0.287s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest/logger_all.log
+[0.287s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest_build/events.log
+[0.288s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest_build/logger_all.log
+[0.288s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/move_group.launch.py
+[0.288s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/moveit_rviz.launch.py
+[0.288s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/ros2_control.launch.py
+[0.288s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/rsp.launch.py
+[0.289s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/setup_assistant.launch.py
+[0.289s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/spawn_controllers.launch.py
+[0.289s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/static_virtual_joint_tfs.launch.py
+[0.289s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/warehouse_db.launch.py
+[0.289s] [33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:67 (file):
+[0.290s]   Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+[0.290s]   symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+[0.290s]   Use the cmake_policy command to set the policy and suppress this warning.
+[0.291s] Call Stack (most recent call first):
+[0.291s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:364 (ament_cmake_symlink_install_directory)
+[0.291s]   cmake_install.cmake:46 (include)
+[0.292s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.292s] [0m
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.ros2_control.xacro
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.srdf
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.urdf.xacro
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/build/.built_by
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/build/COLCON_IGNORE
+[0.292s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/initial_positions.yaml
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/.colcon_install_layout
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/COLCON_IGNORE
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/_local_setup_util_ps1.py
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/_local_setup_util_sh.py
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.bash
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.ps1
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.sh
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.zsh
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.bash
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.ps1
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.sh
+[0.293s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.zsh
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/joint_limits.yaml
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/kinematics.yaml
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/COLCON_IGNORE
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/build_2026-08-08_22-13-07/events.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/build_2026-08-08_22-13-07/logger_all.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest/events.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest/logger_all.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest_build/events.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest_build/logger_all.log
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/moveit.rviz
+[0.294s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/moveit_controllers.yaml
+[0.295s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/pilz_cartesian_limits.yaml
+[0.295s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/ros2_controllers.yaml
+[0.295s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/.setup_assistant
+[0.295s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/arm_robot_ws/build/arm_moveit_config

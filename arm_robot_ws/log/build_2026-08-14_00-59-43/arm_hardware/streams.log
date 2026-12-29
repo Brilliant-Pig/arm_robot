@@ -1,0 +1,21 @@
+[1.570s] Invoking command in '/home/orangepi/arm_robot_ws/src/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_hardware build --build-base /home/orangepi/arm_robot_ws/build/arm_hardware/build install --record /home/orangepi/arm_robot_ws/build/arm_hardware/install.log --single-version-externally-managed install_data
+[1.949s] running egg_info
+[1.951s] writing ../../build/arm_hardware/arm_hardware.egg-info/PKG-INFO
+[1.951s] writing dependency_links to ../../build/arm_hardware/arm_hardware.egg-info/dependency_links.txt
+[1.964s] writing entry points to ../../build/arm_hardware/arm_hardware.egg-info/entry_points.txt
+[1.969s] writing requirements to ../../build/arm_hardware/arm_hardware.egg-info/requires.txt
+[1.972s] writing top-level names to ../../build/arm_hardware/arm_hardware.egg-info/top_level.txt
+[1.976s] reading manifest file '../../build/arm_hardware/arm_hardware.egg-info/SOURCES.txt'
+[1.978s] writing manifest file '../../build/arm_hardware/arm_hardware.egg-info/SOURCES.txt'
+[1.979s] running build
+[1.980s] running build_py
+[1.982s] running install
+[1.984s] running install_lib
+[1.988s] running install_data
+[1.989s] running install_egg_info
+[1.992s] removing '/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm_hardware-0.0.0-py3.10.egg-info' (and everything under it)
+[1.993s] Copying ../../build/arm_hardware/arm_hardware.egg-info to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm_hardware-0.0.0-py3.10.egg-info
+[1.994s] running install_scripts
+[2.030s] Installing servo_driver script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+[2.031s] writing list of installed files to '/home/orangepi/arm_robot_ws/build/arm_hardware/install.log'
+[2.132s] Invoked command in '/home/orangepi/arm_robot_ws/src/arm_hardware' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_hardware build --build-base /home/orangepi/arm_robot_ws/build/arm_hardware/build install --record /home/orangepi/arm_robot_ws/build/arm_hardware/install.log --single-version-externally-managed install_data

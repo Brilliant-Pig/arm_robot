@@ -1,0 +1,36 @@
+[0.021s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/arm_robot_ws/build/arm_camera -- -j8 -l8
+[0.125s] [35m[1mConsolidate compiler generated dependencies of target mindvision_camera[0m
+[0.213s] [ 50%] [32mBuilding CXX object CMakeFiles/mindvision_camera.dir/src/main.cpp.o[0m
+[5.463s] [01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:[m[K In constructor ‘[01m[KMindVisionCamera::MindVisionCamera()[m[K’:
+[5.464s] [01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:200:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids converting a string constant to ‘[01m[Kchar*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings-Wwrite-strings]8;;[m[K]
+[5.464s]   200 |             [01;35m[K"/home/orangepi/mindvision/"[m[K
+[5.465s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.465s]   201 | [01;35m[K            "linuxSDK_V2.1.0.49202602041120/"[m[K
+[5.466s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.466s]   202 | [01;35m[K            "demo/QT5_Demo/Camera/Configs/"[m[K
+[5.467s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.467s]   203 | [01;35m[K            "MV-GE507GC-Group0.config"[m[K;
+[5.467s]       |             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.974s] [100%] [32m[1mLinking CXX executable mindvision_camera[0m
+[9.761s] [100%] Built target mindvision_camera
+[9.793s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/arm_robot_ws/build/arm_camera -- -j8 -l8
+[9.808s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_camera': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/arm_robot_ws/build/arm_camera
+[9.829s] -- Install configuration: ""
+[9.831s] -- Execute custom install script
+[9.831s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/lib/arm_camera/mindvision_camera
+[9.832s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/package_run_dependencies/arm_camera
+[9.833s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/parent_prefix_path/arm_camera
+[9.833s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.sh
+[9.833s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.dsv
+[9.834s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.sh
+[9.834s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.dsv
+[9.835s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.bash
+[9.835s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.sh
+[9.836s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.zsh
+[9.836s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.dsv
+[9.837s] -- Symlinking: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.dsv
+[9.845s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/packages/arm_camera
+[9.845s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig.cmake
+[9.846s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig-version.cmake
+[9.846s] -- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.xml
+[9.849s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_camera' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/arm_robot_ws/build/arm_camera

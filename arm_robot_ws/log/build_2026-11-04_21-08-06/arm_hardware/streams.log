@@ -1,0 +1,29 @@
+[2.729s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data
+[3.322s] running develop
+[3.350s] Traceback (most recent call last):
+[3.351s]   File "/home/orangepi/arm_robot_ws/build/arm_hardware/setup.py", line 6, in <module>
+[3.352s]     setup(
+[3.354s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/__init__.py", line 117, in setup
+[3.356s]     return distutils.core.setup(**attrs)
+[3.357s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 186, in setup
+[3.359s]     return run_commands(dist)
+[3.360s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 202, in run_commands
+[3.361s]     dist.run_commands()
+[3.362s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1002, in run_commands
+[3.363s]     self.run_command(cmd)
+[3.364s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/dist.py", line 1104, in run_command
+[3.365s]     super().run_command(command)
+[3.366s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1020, in run_command
+[3.366s]     cmd_obj.ensure_finalized()
+[3.367s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_distutils/cmd.py", line 135, in ensure_finalized
+[3.368s]     self.finalize_options()
+[3.370s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/command/develop.py", line 51, in finalize_options
+[3.371s]     easy_install.finalize_options(self)
+[3.372s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/command/easy_install.py", line 251, in finalize_options
+[3.373s]     'dist_fullname': self.distribution.get_fullname(),
+[3.373s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 275, in get_fullname
+[3.374s]     return _distribution_fullname(self.get_name(), self.get_version())
+[3.375s]   File "/home/orangepi/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 293, in _distribution_fullname
+[3.376s]     canonicalize_version(version, strip_trailing_zero=False),
+[3.376s] TypeError: canonicalize_version() got an unexpected keyword argument 'strip_trailing_zero'
+[3.452s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_hardware' returned '1': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data

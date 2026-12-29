@@ -1,0 +1,19 @@
+[1.585s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data --force
+[2.006s] running develop
+[2.220s] running egg_info
+[2.221s] writing arm_hardware.egg-info/PKG-INFO
+[2.222s] writing dependency_links to arm_hardware.egg-info/dependency_links.txt
+[2.222s] writing entry points to arm_hardware.egg-info/entry_points.txt
+[2.223s] writing requirements to arm_hardware.egg-info/requires.txt
+[2.224s] writing top-level names to arm_hardware.egg-info/top_level.txt
+[2.224s] reading manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[2.225s] writing manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[2.228s] running build_ext
+[2.229s] Creating /home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm-hardware.egg-link (link to .)
+[2.229s] Installing servo_driver script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+[2.230s] 
+[2.231s] Installed /home/orangepi/arm_robot_ws/build/arm_hardware
+[2.232s] running symlink_data
+[2.233s] symbolically linking /home/orangepi/arm_robot_ws/build/arm_hardware/resource/arm_hardware -> /home/orangepi/arm_robot_ws/install/arm_hardware/share/ament_index/resource_index/packages
+[2.234s] symbolically linking /home/orangepi/arm_robot_ws/build/arm_hardware/package.xml -> /home/orangepi/arm_robot_ws/install/arm_hardware/share/arm_hardware
+[2.301s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_hardware' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data --force

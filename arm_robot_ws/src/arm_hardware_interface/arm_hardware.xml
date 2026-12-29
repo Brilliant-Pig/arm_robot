@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+
+<library path="libarm_system">
+
+<class
+name="arm_hardware/ArmSystem"
+type="arm_hardware::ArmSystem"
+base_class_type="hardware_interface::SystemInterface">
+
+<description>
+Arm robot hardware interface
+</description>
+
+</class>
+
+</library>

@@ -1,0 +1,3 @@
+[console_scripts]
+ik_node = arm_control.ik_node:main
+

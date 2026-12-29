@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target arm_system[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/arm_system.dir/src/arm_system.cpp.o[0m
+[01m[K/home/orangepi/arm_robot_ws/src/arm_hardware_interface/src/arm_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type arm_hardware::ArmSystem::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/orangepi/arm_robot_ws/src/arm_hardware_interface/src/arm_system.cpp:267:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kelse[m[K’ without a previous ‘[01m[Kif[m[K’
+  267 | [01;31m[Kelse[m[K
+      | [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/arm_system.dir/build.make:76：CMakeFiles/arm_system.dir/src/arm_system.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/arm_system.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,23 @@
+image_width: 2448
+image_height: 2048
+grid_spacing_mm: 10.0
+pattern_size:
+- 9
+- 9
+homography_pixel_to_plane_mm:
+  rows: 3
+  cols: 3
+  data:
+  - -11.051600930707508
+  - -0.5345408068888213
+  - 1364.6111838930196
+  - -0.47179362218708965
+  - 10.782938077176793
+  - 590.8418370261401
+  - -9.176672341332707e-05
+  - -0.00011459510263869718
+  - 1.0
+reprojection_error_mm: 0.09903516620397568
+reprojection_error_px: 2.3159353733062744
+frame: "\u677F\u5750\u6807\u7CFB: \u539F\u70B9=\u89D2\u70B9\u7F51\u683C\u4E00\u89D2\
+  , +X/+Y=\u68CB\u76D8\u4E24\u4E2A\u6B63\u4EA4\u4E3B\u65B9\u5411, \u5355\u4F4Dmm"

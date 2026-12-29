@@ -1,0 +1,192 @@
+[0.000000] (-) TimerEvent: {}
+[0.001230] (-) JobUnselected: {'identifier': 'arm_control'}
+[0.001401] (-) JobUnselected: {'identifier': 'arm_description'}
+[0.001563] (-) JobUnselected: {'identifier': 'arm_hardware'}
+[0.001717] (-) JobUnselected: {'identifier': 'arm_hardware_interface'}
+[0.001913] (-) JobUnselected: {'identifier': 'arm_moveit_config'}
+[0.002130] (arm_camera) JobQueued: {'identifier': 'arm_camera', 'dependencies': OrderedDict()}
+[0.002476] (arm_camera) JobStarted: {'identifier': 'arm_camera'}
+[0.098616] (arm_camera) JobProgress: {'identifier': 'arm_camera', 'progress': 'cmake'}
+[0.099149] (-) TimerEvent: {}
+[0.101567] (arm_camera) JobProgress: {'identifier': 'arm_camera', 'progress': 'build'}
+[0.103644] (arm_camera) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/orangepi/arm_robot_ws/build/arm_camera', '--', '-j8', '-l8'], 'cwd': '/home/orangepi/arm_robot_ws/build/arm_camera', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('UMS_MOUNTPOINT', '/mnt/ums'), ('GST_V4L2_PREFERRED_FOURCC', 'NV12:YU12:NV16:YUY2'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'orangepi'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('USB_FUNCS', 'adb'), ('LD_LIBRARY_PATH', '/home/orangepi/arm_robot_ws/install/arm_hardware_interface/lib:/home/orangepi/dev_ws_ros2/install/learning_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('PAN_MESA_DEBUG', 'gofaster'), ('HOME', '/home/orangepi'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/orangepi/arm_robot_ws'), ('TERM_PROGRAM_VERSION', '1.124.2'), ('DESKTOP_SESSION', 'gnome'), ('GST_INSPECT_NO_COLORS', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GST_MPP_NO_RGA', '1'), ('ROS_PYTHON_VERSION', '3'), ('COGL_DRIVER', 'gles2'), ('GTK_MODULES', 'gail:atk-bridge'), ('XDG_SEAT_PATH', '/org/freedesktop/DisplayManager/Seat0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2265'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2708'), ('BUNDLED_DEBUGPY_PATH', '/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5866'), ('MANDATORY_PATH', '/usr/share/gconf/gnome.mandatory.path'), ('COLCON_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install:/home/orangepi/dev_ws_ros2/install'), ('GST_V4L2SRC_MAX_RESOLUTION', '3840x2160'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'orangepi'), ('JOURNAL_STREAM', '8:39050'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/gnome.default.path'), ('TERM', 'xterm-256color'), ('GST_GL_API', 'gles2'), ('GST_VIDEO_CONVERT_PREFERRED_FORMAT', 'NV12:NV16:I420:YUY2'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('GST_V4L2SRC_RK_DEVICES', '_mainpath:_selfpath:_bypass:_scale'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/orangepi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/orangepi/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/orangepi/.local/bin:/opt/ros/humble/bin:/home/orangepi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/orangepi5plus:@/tmp/.ICE-unix/2681,unix/orangepi5plus:/tmp/.ICE-unix/2681'), ('GDM_LANG', 'zh_CN'), ('INVOCATION_ID', '78f9286087d544daaa64de6ebc609194'), ('PAPERSIZE', 'a4'), ('GTK3_MODULES', 'xapp-gtk3-module'), ('XDG_SESSION_PATH', '/org/freedesktop/DisplayManager/Session0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('GST_GL_PLATFORM', 'egl'), ('GST_DEBUG_NO_COLOR', '1'), ('GST_V4L2SRC_DEFAULT_DEVICE', '/dev/video-camera0'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-55dacba22ecd179c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'GNOME'), ('PYTHONSTARTUP', '/home/orangepi/.config/Code/User/workspaceStorage/6ddaf212ab0b15286564722372a79b72/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'gnome'), ('XAUTHORITY', '/home/orangepi/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-bd37acd2a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('GST_V4L2_USE_LIBV4L2', '1'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('UMS_SIZE', '256M'), ('XDG_GREETER_DATA_DIR', '/var/lib/lightdm-data/orangepi'), ('AMENT_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/arm_robot_ws/install/arm_camera:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble'), ('LC_MESSAGES', 'en_US.UTF-8'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('UMS_RO', '0'), ('GDMSESSION', 'gnome'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('UMS_FSTYPE', 'vfat'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/orangepi/arm_robot_ws/build/arm_camera'), ('LC_ALL', 'zh_CN.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-gnome:/etc/xdg'), ('COPILOT_DEBUG_NONCE', '09137a52ebdac840405b3d7454b565d3'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:/home/orangepi/arm_robot_ws/install/arm_control/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_urdf/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_topic/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_tf/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_service/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_qos/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_pkg_python/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_parameter/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_node/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_launch/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_action/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_interface/local/lib/python3.10/dist-packages:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_gazebo/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('UMS_MOUNT', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_camera:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble'), ('UMS_FILE', '/userdata/ums_shared.img')]), 'shell': False}
+[0.199352] (-) TimerEvent: {}
+[0.300143] (-) TimerEvent: {}
+[0.380326] (arm_camera) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mindvision_camera\x1b[0m\n'}
+[0.400356] (-) TimerEvent: {}
+[0.468037] (arm_camera) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/mindvision_camera.dir/src/main.cpp.o\x1b[0m\n'}
+[0.500559] (-) TimerEvent: {}
+[0.601202] (-) TimerEvent: {}
+[0.701629] (-) TimerEvent: {}
+[0.802118] (-) TimerEvent: {}
+[0.902491] (-) TimerEvent: {}
+[1.002856] (-) TimerEvent: {}
+[1.103238] (-) TimerEvent: {}
+[1.203639] (-) TimerEvent: {}
+[1.315820] (-) TimerEvent: {}
+[1.416309] (-) TimerEvent: {}
+[1.517187] (-) TimerEvent: {}
+[1.617889] (-) TimerEvent: {}
+[1.718675] (-) TimerEvent: {}
+[1.819405] (-) TimerEvent: {}
+[1.920238] (-) TimerEvent: {}
+[2.021009] (-) TimerEvent: {}
+[2.121738] (-) TimerEvent: {}
+[2.222111] (-) TimerEvent: {}
+[2.322468] (-) TimerEvent: {}
+[2.422844] (-) TimerEvent: {}
+[2.523313] (-) TimerEvent: {}
+[2.623871] (-) TimerEvent: {}
+[2.724713] (-) TimerEvent: {}
+[2.825476] (-) TimerEvent: {}
+[2.926177] (-) TimerEvent: {}
+[3.026630] (-) TimerEvent: {}
+[3.127342] (-) TimerEvent: {}
+[3.228131] (-) TimerEvent: {}
+[3.329080] (-) TimerEvent: {}
+[3.429922] (-) TimerEvent: {}
+[3.530649] (-) TimerEvent: {}
+[3.631105] (-) TimerEvent: {}
+[3.731906] (-) TimerEvent: {}
+[3.832682] (-) TimerEvent: {}
+[3.933580] (-) TimerEvent: {}
+[4.034488] (-) TimerEvent: {}
+[4.135278] (-) TimerEvent: {}
+[4.236076] (-) TimerEvent: {}
+[4.336905] (-) TimerEvent: {}
+[4.437754] (-) TimerEvent: {}
+[4.538129] (-) TimerEvent: {}
+[4.638656] (-) TimerEvent: {}
+[4.739462] (-) TimerEvent: {}
+[4.840232] (-) TimerEvent: {}
+[4.940968] (-) TimerEvent: {}
+[5.041706] (-) TimerEvent: {}
+[5.142595] (-) TimerEvent: {}
+[5.243302] (-) TimerEvent: {}
+[5.343718] (-) TimerEvent: {}
+[5.444125] (-) TimerEvent: {}
+[5.544530] (-) TimerEvent: {}
+[5.644916] (-) TimerEvent: {}
+[5.745307] (-) TimerEvent: {}
+[5.845741] (-) TimerEvent: {}
+[5.946129] (-) TimerEvent: {}
+[6.046524] (-) TimerEvent: {}
+[6.146927] (-) TimerEvent: {}
+[6.247307] (-) TimerEvent: {}
+[6.347840] (-) TimerEvent: {}
+[6.448316] (-) TimerEvent: {}
+[6.548788] (-) TimerEvent: {}
+[6.649524] (-) TimerEvent: {}
+[6.750317] (-) TimerEvent: {}
+[6.851056] (-) TimerEvent: {}
+[6.951779] (-) TimerEvent: {}
+[7.052499] (-) TimerEvent: {}
+[7.153273] (-) TimerEvent: {}
+[7.254066] (-) TimerEvent: {}
+[7.354836] (-) TimerEvent: {}
+[7.455675] (-) TimerEvent: {}
+[7.556512] (-) TimerEvent: {}
+[7.657318] (-) TimerEvent: {}
+[7.758065] (-) TimerEvent: {}
+[7.858841] (-) TimerEvent: {}
+[7.959546] (-) TimerEvent: {}
+[8.059945] (-) TimerEvent: {}
+[8.160332] (-) TimerEvent: {}
+[8.260704] (-) TimerEvent: {}
+[8.361083] (-) TimerEvent: {}
+[8.461449] (-) TimerEvent: {}
+[8.561816] (-) TimerEvent: {}
+[8.662187] (-) TimerEvent: {}
+[8.762563] (-) TimerEvent: {}
+[8.862938] (-) TimerEvent: {}
+[8.963308] (-) TimerEvent: {}
+[9.063696] (-) TimerEvent: {}
+[9.164117] (-) TimerEvent: {}
+[9.264536] (-) TimerEvent: {}
+[9.364922] (-) TimerEvent: {}
+[9.465398] (-) TimerEvent: {}
+[9.566243] (-) TimerEvent: {}
+[9.666897] (-) TimerEvent: {}
+[9.767836] (-) TimerEvent: {}
+[9.868824] (-) TimerEvent: {}
+[9.969763] (-) TimerEvent: {}
+[10.070723] (-) TimerEvent: {}
+[10.171368] (-) TimerEvent: {}
+[10.271987] (-) TimerEvent: {}
+[10.372596] (-) TimerEvent: {}
+[10.473385] (-) TimerEvent: {}
+[10.574091] (-) TimerEvent: {}
+[10.674846] (-) TimerEvent: {}
+[10.775416] (-) TimerEvent: {}
+[10.876421] (-) TimerEvent: {}
+[10.977310] (-) TimerEvent: {}
+[11.078101] (-) TimerEvent: {}
+[11.178847] (-) TimerEvent: {}
+[11.279589] (-) TimerEvent: {}
+[11.380451] (-) TimerEvent: {}
+[11.481247] (-) TimerEvent: {}
+[11.497715] (arm_camera) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable mindvision_camera\x1b[0m\n'}
+[11.581428] (-) TimerEvent: {}
+[11.682322] (-) TimerEvent: {}
+[11.783053] (-) TimerEvent: {}
+[11.883874] (-) TimerEvent: {}
+[11.984590] (-) TimerEvent: {}
+[12.085349] (-) TimerEvent: {}
+[12.186247] (-) TimerEvent: {}
+[12.287221] (-) TimerEvent: {}
+[12.388006] (-) TimerEvent: {}
+[12.488740] (-) TimerEvent: {}
+[12.589459] (-) TimerEvent: {}
+[12.690380] (-) TimerEvent: {}
+[12.791182] (-) TimerEvent: {}
+[12.891918] (-) TimerEvent: {}
+[12.992648] (-) TimerEvent: {}
+[13.093567] (-) TimerEvent: {}
+[13.194304] (-) TimerEvent: {}
+[13.295058] (-) TimerEvent: {}
+[13.395889] (-) TimerEvent: {}
+[13.496619] (-) TimerEvent: {}
+[13.597439] (-) TimerEvent: {}
+[13.698223] (-) TimerEvent: {}
+[13.798971] (-) TimerEvent: {}
+[13.899767] (-) TimerEvent: {}
+[14.000519] (-) TimerEvent: {}
+[14.101276] (-) TimerEvent: {}
+[14.202024] (-) TimerEvent: {}
+[14.303004] (-) TimerEvent: {}
+[14.403371] (-) TimerEvent: {}
+[14.503740] (-) TimerEvent: {}
+[14.604321] (-) TimerEvent: {}
+[14.705059] (-) TimerEvent: {}
+[14.805521] (-) TimerEvent: {}
+[14.906280] (-) TimerEvent: {}
+[15.007094] (-) TimerEvent: {}
+[15.102232] (arm_camera) StdoutLine: {'line': b'[100%] Built target mindvision_camera\n'}
+[15.107256] (-) TimerEvent: {}
+[15.124832] (arm_camera) CommandEnded: {'returncode': 0}
+[15.132682] (arm_camera) JobProgress: {'identifier': 'arm_camera', 'progress': 'install'}
+[15.144094] (arm_camera) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/orangepi/arm_robot_ws/build/arm_camera'], 'cwd': '/home/orangepi/arm_robot_ws/build/arm_camera', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('UMS_MOUNTPOINT', '/mnt/ums'), ('GST_V4L2_PREFERRED_FOURCC', 'NV12:YU12:NV16:YUY2'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'orangepi'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('USB_FUNCS', 'adb'), ('LD_LIBRARY_PATH', '/home/orangepi/arm_robot_ws/install/arm_hardware_interface/lib:/home/orangepi/dev_ws_ros2/install/learning_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('PAN_MESA_DEBUG', 'gofaster'), ('HOME', '/home/orangepi'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/orangepi/arm_robot_ws'), ('TERM_PROGRAM_VERSION', '1.124.2'), ('DESKTOP_SESSION', 'gnome'), ('GST_INSPECT_NO_COLORS', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GST_MPP_NO_RGA', '1'), ('ROS_PYTHON_VERSION', '3'), ('COGL_DRIVER', 'gles2'), ('GTK_MODULES', 'gail:atk-bridge'), ('XDG_SEAT_PATH', '/org/freedesktop/DisplayManager/Seat0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2265'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2708'), ('BUNDLED_DEBUGPY_PATH', '/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5866'), ('MANDATORY_PATH', '/usr/share/gconf/gnome.mandatory.path'), ('COLCON_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install:/home/orangepi/dev_ws_ros2/install'), ('GST_V4L2SRC_MAX_RESOLUTION', '3840x2160'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'orangepi'), ('JOURNAL_STREAM', '8:39050'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/gnome.default.path'), ('TERM', 'xterm-256color'), ('GST_GL_API', 'gles2'), ('GST_VIDEO_CONVERT_PREFERRED_FORMAT', 'NV12:NV16:I420:YUY2'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('GST_V4L2SRC_RK_DEVICES', '_mainpath:_selfpath:_bypass:_scale'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/orangepi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/orangepi/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/orangepi/.local/bin:/opt/ros/humble/bin:/home/orangepi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/orangepi5plus:@/tmp/.ICE-unix/2681,unix/orangepi5plus:/tmp/.ICE-unix/2681'), ('GDM_LANG', 'zh_CN'), ('INVOCATION_ID', '78f9286087d544daaa64de6ebc609194'), ('PAPERSIZE', 'a4'), ('GTK3_MODULES', 'xapp-gtk3-module'), ('XDG_SESSION_PATH', '/org/freedesktop/DisplayManager/Session0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('GST_GL_PLATFORM', 'egl'), ('GST_DEBUG_NO_COLOR', '1'), ('GST_V4L2SRC_DEFAULT_DEVICE', '/dev/video-camera0'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/orangepi/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-55dacba22ecd179c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'GNOME'), ('PYTHONSTARTUP', '/home/orangepi/.config/Code/User/workspaceStorage/6ddaf212ab0b15286564722372a79b72/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'gnome'), ('XAUTHORITY', '/home/orangepi/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-bd37acd2a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('GST_V4L2_USE_LIBV4L2', '1'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('UMS_SIZE', '256M'), ('XDG_GREETER_DATA_DIR', '/var/lib/lightdm-data/orangepi'), ('AMENT_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/arm_robot_ws/install/arm_camera:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble'), ('LC_MESSAGES', 'en_US.UTF-8'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('UMS_RO', '0'), ('GDMSESSION', 'gnome'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('UMS_FSTYPE', 'vfat'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/orangepi/arm_robot_ws/build/arm_camera'), ('LC_ALL', 'zh_CN.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-gnome:/etc/xdg'), ('COPILOT_DEBUG_NONCE', '09137a52ebdac840405b3d7454b565d3'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:/home/orangepi/arm_robot_ws/install/arm_control/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_urdf/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_topic/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_tf/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_service/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_qos/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_pkg_python/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_parameter/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_node/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_launch/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_action/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_interface/local/lib/python3.10/dist-packages:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_gazebo/lib/python3.10/site-packages:/home/orangepi/dev_ws_ros2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('UMS_MOUNT', '0'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/orangepi/arm_robot_ws/install/arm_moveit_config:/home/orangepi/arm_robot_ws/install/arm_hardware_interface:/home/orangepi/arm_robot_ws/install/arm_description:/home/orangepi/arm_robot_ws/install/arm_camera:/home/orangepi/dev_ws_ros2/install/learning_topic_cpp:/home/orangepi/dev_ws_ros2/install/learning_tf_cpp:/home/orangepi/dev_ws_ros2/install/learning_service_cpp:/home/orangepi/dev_ws_ros2/install/learning_pkg_c:/home/orangepi/dev_ws_ros2/install/learning_parameter_cpp:/home/orangepi/dev_ws_ros2/install/learning_node_cpp:/home/orangepi/dev_ws_ros2/install/learning_action_cpp:/home/orangepi/dev_ws_ros2/install/learning_interface:/home/orangepi/arm_robot_ws/install/arm_hardware:/home/orangepi/arm_robot_ws/install/arm_control:/home/orangepi/dev_ws_ros2/install/learning_urdf:/home/orangepi/dev_ws_ros2/install/learning_topic:/home/orangepi/dev_ws_ros2/install/learning_tf:/home/orangepi/dev_ws_ros2/install/learning_service:/home/orangepi/dev_ws_ros2/install/learning_qos:/home/orangepi/dev_ws_ros2/install/learning_pkg_python:/home/orangepi/dev_ws_ros2/install/learning_parameter:/home/orangepi/dev_ws_ros2/install/learning_node:/home/orangepi/dev_ws_ros2/install/learning_launch:/home/orangepi/dev_ws_ros2/install/learning_action:/home/orangepi/dev_ws_ros2/install/learning_gazebo_harmonic:/home/orangepi/dev_ws_ros2/install/learning_gazebo:/home/orangepi/dev_ws_ros2/install/learning_cv:/opt/ros/humble'), ('UMS_FILE', '/userdata/ums_shared.img')]), 'shell': False}
+[15.174251] (arm_camera) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.176600] (arm_camera) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[15.178124] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/lib/arm_camera/mindvision_camera\n'}
+[15.178840] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/package_run_dependencies/arm_camera\n'}
+[15.179520] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/parent_prefix_path/arm_camera\n'}
+[15.180224] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.sh\n'}
+[15.180878] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.dsv\n'}
+[15.181448] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.sh\n'}
+[15.182068] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.dsv\n'}
+[15.182700] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.bash\n'}
+[15.183317] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.sh\n'}
+[15.183955] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.zsh\n'}
+[15.184623] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.dsv\n'}
+[15.185134] (arm_camera) StdoutLine: {'line': b'-- Symlinking: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.dsv\n'}
+[15.207439] (-) TimerEvent: {}
+[15.216873] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/packages/arm_camera\n'}
+[15.217649] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig.cmake\n'}
+[15.218251] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig-version.cmake\n'}
+[15.218753] (arm_camera) StdoutLine: {'line': b'-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.xml\n'}
+[15.237804] (arm_camera) CommandEnded: {'returncode': 0}
+[15.307545] (-) TimerEvent: {}
+[15.407955] (-) TimerEvent: {}
+[15.416299] (arm_camera) JobEnded: {'identifier': 'arm_camera', 'rc': 0}
+[15.419188] (-) EventReactorShutdown: {}

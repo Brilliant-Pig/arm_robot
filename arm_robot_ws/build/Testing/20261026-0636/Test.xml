@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261026-0636-Experimental"
+	Name="orangepi5plus"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/aarch64-linux-gnu-g++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="orangepi5plus"
+	OSRelease="5.10.110-rockchip-rk3588"
+	OSVersion="#1.0.0 SMP Fri May 19 14:51:12 CST 2023"
+	OSPlatform="aarch64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="8"
+	ModelID="0"
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="8"
+	NumberOfPhysicalCPU="1"
+	TotalVirtualMemory="7985"
+	TotalPhysicalMemory="15970"
+	LogicalProcessorsPerPhysical="8"
+	ProcessorClockFrequency="0"
+	>
+	<Testing>
+		<StartDateTime>Oct 26 16:00 CST</StartDateTime>
+		<StartTestTime>1793001658</StartTestTime>
+		<TestList/>
+		<EndDateTime>Oct 26 16:00 CST</EndDateTime>
+		<EndTestTime>1793001658</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

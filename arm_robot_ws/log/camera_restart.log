@@ -1,0 +1,42 @@
+[INFO] [1790131667.293017636] [mindvision_camera]: ========================================
+[INFO] [1790131667.293263217] [mindvision_camera]: Starting MindVision camera...
+[INFO] [1790131667.293316591] [mindvision_camera]: ========================================
+[INFO] [1790131667.293346633] [mindvision_camera]: CameraSdkInit success.
+[INFO] [1790131667.898509993] [mindvision_camera]: CameraEnumerateDevice status = 0, count = 1
+[INFO] [1790131669.190465213] [mindvision_camera]: MindVision camera initialized.
+[INFO] [1790131669.190883167] [mindvision_camera]: CameraGetCapability success.
+[INFO] [1790131669.191156456] [mindvision_camera]: bParamInDevice = 0
+[INFO] [1790131669.191399120] [mindvision_camera]: ========================================
+[INFO] [1790131669.191653451] [mindvision_camera]: Loading camera parameter file:
+[INFO] [1790131669.191861991] [mindvision_camera]: /home/orangepi/mindvision/linuxSDK_V2.1.0.49202602041120/demo/QT5_Demo/Camera/Configs/MV-GE507GC-Group0.config
+[INFO] [1790131669.192085114] [mindvision_camera]: Parameter file exists.
+[INFO] [1790131669.494676711] [mindvision_camera]: Camera parameter file loaded successfully.
+[INFO] [1790131669.497157603] [mindvision_camera]: ========================================
+[INFO] [1790131669.497560683] [mindvision_camera]: Parameters AFTER loading .config
+[INFO] [1790131669.497861388] [mindvision_camera]: ========================================
+[INFO] [1790131669.498177552] [mindvision_camera]: Gain status = 0
+[INFO] [1790131669.498454924] [mindvision_camera]: Gain: R=178 G=100 B=188
+[INFO] [1790131669.498734046] [mindvision_camera]: Gamma status = 0
+[INFO] [1790131669.499006752] [mindvision_camera]: Gamma = 100
+[INFO] [1790131669.499278291] [mindvision_camera]: Contrast status = 0
+[INFO] [1790131669.499554788] [mindvision_camera]: Contrast = 102
+[INFO] [1790131669.499822536] [mindvision_camera]: Exposure status = 0
+[INFO] [1790131669.500114491] [mindvision_camera]: Exposure = 300000.000000 us
+[INFO] [1790131669.500404405] [mindvision_camera]: ========================================
+[INFO] [1790131669.500677694] [mindvision_camera]: Camera ISP output format: RGB8
+[INFO] [1790131669.500946900] [mindvision_camera]: Maximum resolution: 2448 x 2048
+[INFO] [1790131669.505226191] [mindvision_camera]: MindVision camera started.
+[INFO] [1790131669.518291273] [mindvision_camera]: Publishing image to /camera/image_raw
+[INFO] [1790131669.518493687] [mindvision_camera]: ========================================
+CtiPath: /usr/lib/fg_cxp.cti is error or system not find
+CXP system count:0
+DetectMSDevice....................
+MSCamera Begin link......................................
+user control fd open failed
+BackWorkerStop
+begin destory msdevice
+end destory msdevice
+End DetectMSDevice
+[INFO] [1790168706.856696200] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1790168706.999415133] [mindvision_camera]: Stopping MindVision camera...
+[INFO] [1790168707.013408695] [mindvision_camera]: MindVision camera stopped.

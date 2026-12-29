@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro"
+       name="arm_robot">
+
+
+<!-- ================================================= -->
+<!-- ROS2 CONTROL HARDWARE -->
+<!-- ================================================= -->
+
+
+<ros2_control name="ArmRobotSystem"
+              type="system">
+
+
+<hardware>
+
+
+    <!--
+        目前使用Python servo_driver_node.py
+
+        后续如果改成标准hardware_interface
+        这里替换plugin
+    -->
+
+
+    <plugin>
+        mock_components/GenericSystem
+    </plugin>
+
+
+</hardware>
+
+
+
+<!-- ============================= -->
+<!-- Joint 0 CH0 -->
+<!-- ============================= -->
+
+<joint name="joint0">
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+</joint>
+
+
+
+<!-- ============================= -->
+<!-- Joint 1 CH1 -->
+<!-- ============================= -->
+
+<joint name="joint1">
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+</joint>
+
+
+
+<!-- ============================= -->
+<!-- Joint 2 CH2 -->
+<!-- ============================= -->
+
+
+<joint name="joint2">
+
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+
+</joint>
+
+
+
+
+
+<!-- ============================= -->
+<!-- Joint 3 CH3 -->
+<!-- ============================= -->
+
+
+<joint name="joint3">
+
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+
+</joint>
+
+
+
+
+
+<!-- ============================= -->
+<!-- Joint 4 CH4 -->
+<!-- ============================= -->
+
+
+<joint name="joint4">
+
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+
+</joint>
+
+
+
+
+
+<!-- ============================= -->
+<!-- Gripper CH5 -->
+<!-- ============================= -->
+
+
+<joint name="gripper_joint">
+
+
+    <command_interface name="position"/>
+
+    <state_interface name="position"/>
+
+
+</joint>
+
+
+
+</ros2_control>
+
+
+
+</robot>

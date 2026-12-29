@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing arm_hardware.egg-info/PKG-INFO
+writing dependency_links to arm_hardware.egg-info/dependency_links.txt
+writing entry points to arm_hardware.egg-info/entry_points.txt
+writing requirements to arm_hardware.egg-info/requires.txt
+writing top-level names to arm_hardware.egg-info/top_level.txt
+reading manifest file 'arm_hardware.egg-info/SOURCES.txt'
+writing manifest file 'arm_hardware.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm-hardware.egg-link (link to .)
+Installing servo_driver script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+Installing vision_grasp_node script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+
+Installed /home/orangepi/arm_robot_ws/build/arm_hardware
+running symlink_data

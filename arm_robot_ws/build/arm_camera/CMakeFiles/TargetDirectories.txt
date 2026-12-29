@@ -1,0 +1,10 @@
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/uninstall.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/arm_camera_uninstall.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/mindvision_camera.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/test.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/edit_cache.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/rebuild_cache.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/list_install_components.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/install.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/install/local.dir
+/home/orangepi/arm_robot_ws/build/arm_camera/CMakeFiles/install/strip.dir

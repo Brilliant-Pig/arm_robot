@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target mindvision_camera[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/mindvision_camera.dir/src/main.cpp.o[0m
+[01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:[m[K In constructor ‘[01m[KMindVisionCamera::MindVisionCamera()[m[K’:
+[01m[K/home/orangepi/arm_robot_ws/src/arm_camera/src/main.cpp:307:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids converting a string constant to ‘[01m[Kchar*[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wwrite-strings-Wwrite-strings]8;;[m[K]
+  307 |             [01;35m[K"/home/mindvision/linuxSDK_V2.1.0.49202602041120/demo/QT5_Demo/Camera/Configs/MV-GE507GC-Group0.config"[m[K;
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable mindvision_camera[0m
+[100%] Built target mindvision_camera
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/lib/arm_camera/mindvision_camera
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/package_run_dependencies/arm_camera
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/parent_prefix_path/arm_camera
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.dsv
+-- Symlinking: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/packages/arm_camera
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig.cmake
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig-version.cmake
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.xml

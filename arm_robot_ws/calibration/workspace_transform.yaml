@@ -1,0 +1,9 @@
+method: probe
+z_plane_m: 0.1339
+dx_m: 0.2594
+dy_m: 0.0
+theta_deg: -135.367
+note: "base_link->board: t=(dx_m,dy_m,z_plane_m), Rz(theta_deg); board mm plane; probe P0/P1 from arm FK"
+p0_m: [0.2594, 0.0, 0.1339]
+p1_m: [0.2201, -0.0388, 0.1297]
+probe_tool_z_m: 0.0

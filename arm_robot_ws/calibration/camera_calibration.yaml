@@ -1,0 +1,51 @@
+image_width: 2448
+image_height: 2048
+camera_matrix:
+  rows: 3
+  cols: 3
+  data:
+  - 5467.101242348747
+  - 0.0
+  - 1380.2884538841552
+  - 0.0
+  - 5461.549405176226
+  - 997.2898535159536
+  - 0.0
+  - 0.0
+  - 1.0
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data:
+  - 0.15916101353151207
+  - -0.10051377910684912
+  - -0.0018439342754378507
+  - 0.013625701575347062
+  - 20.60150586910552
+distortion_model: plumb_bob
+reprojection_error: 0.9482834054289926
+calibration_images:
+- 001.png
+- 002.png
+- 003.png
+- 004.png
+- 005.png
+- 006.png
+- 007.png
+- 008.png
+- 009.png
+- 010.png
+- 011.png
+- 012.png
+- 013.png
+- 014.png
+- 015.png
+- 016.png
+- 017.png
+- 018.png
+- 019.png
+- 020.png
+- 021.png
+- 022.png
+- 023.png
+- 024.png

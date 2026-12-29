@@ -1,0 +1,18 @@
+[1.165s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_vision': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data
+[1.599s] running develop
+[1.841s] running egg_info
+[1.842s] writing arm_vision.egg-info/PKG-INFO
+[1.842s] writing dependency_links to arm_vision.egg-info/dependency_links.txt
+[1.853s] writing entry points to arm_vision.egg-info/entry_points.txt
+[1.855s] writing requirements to arm_vision.egg-info/requires.txt
+[1.855s] writing top-level names to arm_vision.egg-info/top_level.txt
+[1.856s] reading manifest file 'arm_vision.egg-info/SOURCES.txt'
+[1.857s] writing manifest file 'arm_vision.egg-info/SOURCES.txt'
+[1.861s] running build_ext
+[1.863s] Creating /home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages/arm-vision.egg-link (link to .)
+[1.863s] Installing calibrate_camera script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[1.864s] Installing capture_checkerboard script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[1.864s] 
+[1.864s] Installed /home/orangepi/arm_robot_ws/build/arm_vision
+[1.864s] running symlink_data
+[1.951s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_vision' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data

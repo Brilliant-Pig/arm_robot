@@ -1,0 +1,12 @@
+[INFO] [launch]: All log files can be found below /home/orangepi/.ros/log/2026-09-25-16-02-15-496434-orangepi5plus-665174
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [665196]
+[robot_state_publisher-1] [INFO] [1790323336.752089580] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1790323336.752282369] [robot_state_publisher]: got segment gripper_base
+[robot_state_publisher-1] [INFO] [1790323336.752296078] [robot_state_publisher]: got segment left_finger
+[robot_state_publisher-1] [INFO] [1790323336.752305119] [robot_state_publisher]: got segment link1
+[robot_state_publisher-1] [INFO] [1790323336.752312702] [robot_state_publisher]: got segment link2
+[robot_state_publisher-1] [INFO] [1790323336.752319411] [robot_state_publisher]: got segment link3
+[robot_state_publisher-1] [INFO] [1790323336.752326411] [robot_state_publisher]: got segment link4
+[robot_state_publisher-1] [INFO] [1790323336.752333411] [robot_state_publisher]: got segment link5
+[robot_state_publisher-1] [INFO] [1790323336.752340411] [robot_state_publisher]: got segment right_finger

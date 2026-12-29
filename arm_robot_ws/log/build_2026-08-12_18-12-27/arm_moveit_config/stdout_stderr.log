@@ -1,0 +1,106 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/package_run_dependencies/arm_moveit_config
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/parent_prefix_path/arm_moveit_config
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/path.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/environment/path.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/local_setup.dsv
+-- Symlinking: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/package.dsv
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/ament_index/resource_index/packages/arm_moveit_config
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/cmake/arm_moveit_configConfig.cmake
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/cmake/arm_moveit_configConfig-version.cmake
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/package.xml
+[33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:67 (file):
+  Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+  symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:361 (ament_cmake_symlink_install_directory)
+  cmake_install.cmake:46 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:78 (file):
+  Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+  symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:361 (ament_cmake_symlink_install_directory)
+  cmake_install.cmake:46 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/build/.built_by
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/build/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/demo.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/.colcon_install_layout
+[33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:67 (file):
+  Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+  symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:364 (ament_cmake_symlink_install_directory)
+  cmake_install.cmake:46 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/_local_setup_util_ps1.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/_local_setup_util_sh.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.ps1
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/local_setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.ps1
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/install/setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/build_2026-08-07_00-44-36/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/build_2026-08-07_00-44-36/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest_build/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/log/latest_build/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/move_group.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/moveit_rviz.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/ros2_control.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/rsp.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/setup_assistant.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/spawn_controllers.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/static_virtual_joint_tfs.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/launch/warehouse_db.launch.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.ros2_control.xacro
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.srdf
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/arm_robot.urdf.xacro
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/build/.built_by
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/build/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/initial_positions.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/.colcon_install_layout
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/_local_setup_util_ps1.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/_local_setup_util_sh.py
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.ps1
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/local_setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.bash
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.ps1
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.sh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/install/setup.zsh
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/joint_limits.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/kinematics.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/COLCON_IGNORE
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/build_2026-08-08_22-13-07/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/build_2026-08-08_22-13-07/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest_build/events.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/log/latest_build/logger_all.log
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/moveit.rviz
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/moveit_controllers.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/pilz_cartesian_limits.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/config/ros2_controllers.yaml
+-- Up-to-date symlink: /home/orangepi/arm_robot_ws/install/arm_moveit_config/share/arm_moveit_config/.setup_assistant

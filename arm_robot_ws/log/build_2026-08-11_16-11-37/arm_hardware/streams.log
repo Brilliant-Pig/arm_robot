@@ -1,0 +1,17 @@
+[1.514s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_hardware': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data
+[1.921s] running develop
+[2.138s] running egg_info
+[2.138s] writing arm_hardware.egg-info/PKG-INFO
+[2.139s] writing dependency_links to arm_hardware.egg-info/dependency_links.txt
+[2.147s] writing entry points to arm_hardware.egg-info/entry_points.txt
+[2.148s] writing requirements to arm_hardware.egg-info/requires.txt
+[2.149s] writing top-level names to arm_hardware.egg-info/top_level.txt
+[2.154s] reading manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[2.155s] writing manifest file 'arm_hardware.egg-info/SOURCES.txt'
+[2.157s] running build_ext
+[2.158s] Creating /home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages/arm-hardware.egg-link (link to .)
+[2.161s] Installing servo_driver script to /home/orangepi/arm_robot_ws/install/arm_hardware/lib/arm_hardware
+[2.163s] 
+[2.165s] Installed /home/orangepi/arm_robot_ws/build/arm_hardware
+[2.166s] running symlink_data
+[2.227s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_hardware' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_hardware/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_hardware/build --no-deps symlink_data

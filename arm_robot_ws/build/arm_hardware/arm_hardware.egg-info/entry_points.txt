@@ -1,0 +1,3 @@
+[console_scripts]
+servo_driver = arm_hardware.servo_driver_node:main
+vision_grasp_node = arm_hardware.vision_grasp_node:main

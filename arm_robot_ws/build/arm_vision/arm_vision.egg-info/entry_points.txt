@@ -1,0 +1,8 @@
+[console_scripts]
+board_calibrate = arm_vision.board_calibrate:main
+calibrate_camera = arm_vision.calibrate_camera:main
+capture_checkerboard = arm_vision.capture_checkerboard:main
+homography_calibration = arm_vision.homography_calibration:main
+pixel_to_base = arm_vision.pixel_to_base:main
+publish_camera_tf = arm_vision.publish_tf:main
+undistort_live = arm_vision.undistort_live:main

@@ -1,0 +1,8 @@
+method: manual
+z_plane_m: 0.046
+dx_m: 0.0707106781
+dy_m: 0.0707106781
+theta_deg: 0.0
+note: "base_link\u2192\u677F\u5750\u6807\u7CFB: \u5E73\u79FB=(dx_m,dy_m,z_plane_m),\
+  \ \u7ED5Z\u65CB\u8F6Ctheta_deg; \u677F\u5750\u6807\u7CFB\u5373 Homography \u7684\
+  \ mm \u5E73\u9762"

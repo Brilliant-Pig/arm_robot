@@ -1,0 +1,23 @@
+[6.330s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_vision': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data
+[7.397s] running develop
+[8.307s] running egg_info
+[8.310s] writing arm_vision.egg-info/PKG-INFO
+[8.313s] writing dependency_links to arm_vision.egg-info/dependency_links.txt
+[8.319s] writing entry points to arm_vision.egg-info/entry_points.txt
+[8.327s] writing requirements to arm_vision.egg-info/requires.txt
+[8.329s] writing top-level names to arm_vision.egg-info/top_level.txt
+[8.354s] reading manifest file 'arm_vision.egg-info/SOURCES.txt'
+[8.364s] writing manifest file 'arm_vision.egg-info/SOURCES.txt'
+[8.375s] running build_ext
+[8.386s] Creating /home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages/arm-vision.egg-link (link to .)
+[8.392s] Installing board_calibrate script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.397s] Installing calibrate_camera script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.401s] Installing capture_checkerboard script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.406s] Installing homography_calibration script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.410s] Installing pixel_to_base script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.416s] Installing publish_camera_tf script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.420s] Installing undistort_live script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[8.429s] 
+[8.429s] Installed /home/orangepi/arm_robot_ws/build/arm_vision
+[8.431s] running symlink_data
+[8.867s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_vision' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data

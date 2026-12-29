@@ -1,0 +1,25 @@
+[2.441s] Invoking command in '/home/orangepi/arm_robot_ws/build/arm_vision': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data
+[2.898s] running develop
+[3.139s] running egg_info
+[3.139s] creating arm_vision.egg-info
+[3.140s] writing arm_vision.egg-info/PKG-INFO
+[3.141s] writing dependency_links to arm_vision.egg-info/dependency_links.txt
+[3.141s] writing entry points to arm_vision.egg-info/entry_points.txt
+[3.142s] writing requirements to arm_vision.egg-info/requires.txt
+[3.142s] writing top-level names to arm_vision.egg-info/top_level.txt
+[3.143s] writing manifest file 'arm_vision.egg-info/SOURCES.txt'
+[3.143s] reading manifest file 'arm_vision.egg-info/SOURCES.txt'
+[3.144s] writing manifest file 'arm_vision.egg-info/SOURCES.txt'
+[3.145s] running build_ext
+[3.147s] Creating /home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages/arm-vision.egg-link (link to .)
+[3.148s] Installing calibrate_camera script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[3.148s] Installing capture_checkerboard script to /home/orangepi/arm_robot_ws/install/arm_vision/lib/arm_vision
+[3.148s] 
+[3.148s] Installed /home/orangepi/arm_robot_ws/build/arm_vision
+[3.148s] running symlink_data
+[3.148s] creating /home/orangepi/arm_robot_ws/install/arm_vision/share/ament_index
+[3.148s] creating /home/orangepi/arm_robot_ws/install/arm_vision/share/ament_index/resource_index
+[3.148s] creating /home/orangepi/arm_robot_ws/install/arm_vision/share/ament_index/resource_index/packages
+[3.148s] symbolically linking /home/orangepi/arm_robot_ws/build/arm_vision/resource/arm_vision -> /home/orangepi/arm_robot_ws/install/arm_vision/share/ament_index/resource_index/packages
+[3.149s] symbolically linking /home/orangepi/arm_robot_ws/build/arm_vision/package.xml -> /home/orangepi/arm_robot_ws/install/arm_vision/share/arm_vision
+[3.239s] Invoked command in '/home/orangepi/arm_robot_ws/build/arm_vision' returned '0': PYTHONPATH=/home/orangepi/arm_robot_ws/build/arm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/arm_robot_ws/install/arm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/orangepi/arm_robot_ws/build/arm_vision/build --no-deps symlink_data

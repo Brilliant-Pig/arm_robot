@@ -1,0 +1,16 @@
+/home/orangepi/arm_robot_ws/install/arm_camera/lib/arm_camera/mindvision_camera
+/home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/package_run_dependencies/arm_camera
+/home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/parent_prefix_path/arm_camera
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.sh
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/ament_prefix_path.dsv
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.sh
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/environment/path.dsv
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.bash
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.sh
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.zsh
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/local_setup.dsv
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.dsv
+/home/orangepi/arm_robot_ws/install/arm_camera/share/ament_index/resource_index/packages/arm_camera
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig.cmake
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/cmake/arm_cameraConfig-version.cmake
+/home/orangepi/arm_robot_ws/install/arm_camera/share/arm_camera/package.xml
